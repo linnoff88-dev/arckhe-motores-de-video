@@ -14,7 +14,7 @@ from datetime import datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SLUG = "motores-de-video"
 REPO = f"https://github.com/linnoff88-dev/{SLUG}"
-PAGES = f"https://linnoff88-dev.github.io/arckhe-{SLUG}/guia/"
+PAGES = f"https://linnoff88-dev.github.io/arckhe-motores-de-video/arckhe-{SLUG}/guia/"
 LANGS = ("pt", "en", "es")
 CAMPOS = ("nome", "oque", "serve", "formato", "avatar", "acionamento", "nota_exemplos")
 FALTAS = {"en": set(), "es": set()}
@@ -103,14 +103,14 @@ def repo_curto(url):
 # ───────────────────────────── guia ─────────────────────────────
 CSS = """
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#FACC15; --amb2:#AA85B1; --sky:#697B93; --pro:#cbd5e1;
     --ambs:rgba(250,204,21,.12); --link:#FACC15;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#AA85B1; --amb2:#AA85B1; --sky:#697B93; --pro:#b45309;
     --ambs:rgba(250,204,21,.28); --link:#854d0e;
     color-scheme:light;
   }

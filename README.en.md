@@ -1,6 +1,6 @@
 # motores-de-video
 
-[![motores-de-video](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![motores-de-video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This repository is an index. It explains, on one page, each engine ARCKHÉ uses 
 
 ## 📖 User guide
 
-Full page (engines in cards, with videos): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full page (engines in cards, with videos): **https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/en/**
 
 ## The engines
 

@@ -77,7 +77,7 @@
     "guia_h2": "Como manter esta página em dia",
     "guia_sub": "Para só ler a página, nêo precisa instalar nada. Estes passos sêo para quem mantém o índice. Os exemplos novos só aparecem na máquina que publica os vídeos, onde fica o histórico de publicações; em outra máquina o script mantém os exemplos que já estêo no motores.json e regera a página com os textos novos.",
     "passos": [
-      ["Baixe o repositório", "Precisa de Python 3 e git. O ffprobe (do FFmpeg) é opcional: ajuda a descobrir se cada vídeo é 16:9 ou 9:16.", "git clone https://github.com/linnoff88-dev/motores-de-video\ncd motores-de-video"],
+      ["Baixe o repositório", "Precisa de Python 3 e git. O ffprobe (do FFmpeg) é opcional: ajuda a descobrir se cada vídeo é 16:9 ou 9:16.", "git clone https://github.com/linnoff88-dev/arckhe-motores-de-video\ncd motores-de-video"],
       ["Motor novo? Descreva no catalogo.json", "Acrescente o motor com o texto em português e a regra que identifica os vídeos dele (pasta de origem ou canal). Use \"excluir\" para tirar um vídeo e \"fixar\" para escolher um.", "\"regras\": {\"origem\": [\"/meu-motor/edicoes/\"]}"],
       ["Traduza só o que é novo", "Os textos em inglês e espanhol ficam em i18n/en.json e i18n/es.json. O script usa o tradutor central do ARCKHÉ (o comando ARCKHÉ-traduz, que só existe na máquina do ARCKHÉ) para as chaves que faltam. Sem ele, escreva a traduçêo à mêo nesses dois arquivos.", "python3 traduzir.py"],
       ["Releia o histórico e gere tudo", "Escolhe até 3 vídeos públicos, recentes e variados por motor, grava o motores.json e regrava os 3 READMEs e as 3 páginas.", "python3 atualizar-exemplos.py"],

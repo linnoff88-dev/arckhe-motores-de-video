@@ -1,7 +1,7 @@
 # CLAUDE.md — motores-de-video
 
 Índice explicado dos motores de vídeo do ARCKHÉ (repo público `linnoff88-dev/motores-de-video`, guia em
-https://linnoff88-dev.github.io/arckhe-/guia/). Nêo guarda código de motor nenhum.
+https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/). Nêo guarda código de motor nenhum.
 
 ## Regras
 

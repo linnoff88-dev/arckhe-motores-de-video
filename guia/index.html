@@ -1,34 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>motores-de-video — os motores de vídeo do ARCKHÉ</title>
 <meta name="description" content="Índice explicado dos motores de vídeo do ARCKHÉ: o que cada um faz, formato, avatar, como é acionado, link do repositório e 3 vídeos reais publicados.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-motores-de-video/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-motores-de-video/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ambs:rgba(250,204,21,.12); --link:#FACC15;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ambs:rgba(250,204,21,.12); --link:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --ambs:rgba(250,204,21,.28); --link:#854d0e;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --ambs:rgba(250,204,21,.28); --link:#6C67BD;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   body.light .btn.ghost{background:transparent;color:var(--txt)}
   body.light nav{background:rgba(246,247,249,.85)}
   *{box-sizing:border-box}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambs)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:560px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -124,7 +125,7 @@
   pre .k{color:var(--amb2)}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
@@ -144,7 +145,7 @@
     <a class="sec" href="#guia">Atualizar</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/motores-de-video" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-motores-de-video" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -157,10 +158,10 @@
       <p class="lead">23 motores, o que cada um faz e vídeos reais que saíram deles.</p>
       <div class="cta">
         <a class="btn" href="#motores">Ver os motores</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/motores-de-video" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-motores-de-video" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner: motores de vídeo do ARCKHÉ" width="1400" height="788"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner: motores de vídeo do ARCKHÉ" width="1400" height="788"></figure>
   </div>
 </header>
 
@@ -173,7 +174,7 @@
   <span class="chip">O que é</span>
   <h2>Um mapa dos motores, com prova</h2>
   <p class="sub">Nenhum código de motor é copiado aqui. Cada cartêo aponta para o repositório do próprio motor e para vídeos que ele já produziu.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img src="assets/banner-grade.jpg" alt="Banner em grade com os tipos de motor" loading="lazy" style="width:100%;height:auto;display:block" width="1400" height="788"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img src="assets/../capa/capa.png" alt="Banner em grade com os tipos de motor" loading="lazy" style="width:100%;height:auto;display:block" width="1400" height="788"></figure>
   <div class="grid g3">
     <div class="card"><h3>🗂️ Um índice, nêo um motor</h3><p>O que cada motor faz, em linguagem simples, com formato, avatar e acionamento.</p></div>
     <div class="card"><h3>▶️ Até 3 exemplos reais</h3><p>Vídeos públicos, recentes e variados, tirados do histórico de publicações: 56 vídeos de exemplo no total.</p></div>
@@ -208,7 +209,7 @@
   <span class="chip">Para quem mantém o índice · passo a passo</span>
   <h2>Como manter esta página em dia</h2>
   <p class="sub">Para só ler a página, nêo precisa instalar nada. Estes passos sêo para quem mantém o índice. Os exemplos novos só aparecem na máquina que publica os vídeos, onde fica o histórico de publicações; em outra máquina o script mantém os exemplos que já estêo no motores.json e regera a página com os textos novos.</p>
-  <div class="step"><div class="b">1</div><div><h3>Baixe o repositório</h3><p>Precisa de Python 3 e git. O ffprobe (do FFmpeg) é opcional: ajuda a descobrir se cada vídeo é 16:9 ou 9:16.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/motores-de-video
+  <div class="step"><div class="b">1</div><div><h3>Baixe o repositório</h3><p>Precisa de Python 3 e git. O ffprobe (do FFmpeg) é opcional: ajuda a descobrir se cada vídeo é 16:9 ou 9:16.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-motores-de-video
 cd motores-de-video</span></pre></div></div><div class="step"><div class="b">2</div><div><h3>Motor novo? Descreva no catalogo.json</h3><p>Acrescente o motor com o texto em português e a regra que identifica os vídeos dele (pasta de origem ou canal). Use &quot;excluir&quot; para tirar um vídeo e &quot;fixar&quot; para escolher um.</p><pre><span class="k">&quot;regras&quot;: {&quot;origem&quot;: [&quot;/meu-motor/edicoes/&quot;]}</span></pre></div></div><div class="step"><div class="b">3</div><div><h3>Traduza só o que é novo</h3><p>Os textos em inglês e espanhol ficam em i18n/en.json e i18n/es.json. O script usa o tradutor central do ARCKHÉ (o comando ARCKHÉ-traduz, que só existe na máquina do ARCKHÉ) para as chaves que faltam. Sem ele, escreva a traduçêo à mêo nesses dois arquivos.</p><pre><span class="k">python3 traduzir.py</span></pre></div></div><div class="step"><div class="b">4</div><div><h3>Releia o histórico e gere tudo</h3><p>Escolhe até 3 vídeos públicos, recentes e variados por motor, grava o motores.json e regrava os 3 READMEs e as 3 páginas.</p><pre><span class="k">python3 atualizar-exemplos.py</span></pre></div></div><div class="step"><div class="b">5</div><div><h3>Publique</h3><p>Confira a página e o que mudou, e envie. O GitHub Pages publica sozinho a partir da branch main.</p><pre><span class="k">git status
 git add -A &amp;&amp; git commit -m &quot;exemplos atualizados&quot; &amp;&amp; git push</span></pre></div></div>
 </div></section>
@@ -216,7 +217,7 @@ git add -A &amp;&amp; git commit -m &quot;exemplos atualizados&quot; &amp;&amp; 
 <footer>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">JSON</div><div class="pill">GitHub Pages</div>
-    <p style="margin-top:18px">motores-de-video · Índice dos motores de vídeo · <a href="https://github.com/linnoff88-dev/motores-de-video">github.com/linnoff88-dev/motores-de-video</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">motores-de-video · Índice dos motores de vídeo · <a href="https://github.com/linnoff88-dev/arckhe-motores-de-video">github.com/linnoff88-dev/arckhe-motores-de-video</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
