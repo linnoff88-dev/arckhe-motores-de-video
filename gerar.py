@@ -305,7 +305,7 @@ def guia(lang, dados, pt, trad):
 <nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🎞️</span> {SLUG}</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     <a class="sec" href="#escolher">{e(T("ui.nav_escolher"))}</a>
     <a class="sec" href="#motores">{e(T("ui.nav_motores"))}</a>
