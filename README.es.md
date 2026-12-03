@@ -363,4 +363,4 @@ Fuera de la máquina que publica los videos no existe el historial de yt-pubx: e
 
 ## Licencia
 
-MIT. Proyecto de [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Proyecto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
