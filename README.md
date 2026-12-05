@@ -62,7 +62,7 @@ Explicativo visual que ensina opções: um gráfico que funciona como mapa, a me
 
 #### 🌎 Tradução de vídeo EN/ES
 
-Leva um vídeo pronto para inglês e espanhol no mesmo formato do português: roteiro e deixas traduzidos pelo tradutor central, avatar e voz do Nei no idioma novo, montagem no explicavideos. Em espanhol, cada vídeo entra numa fila que publica aos poucos no canal Inema Espanhol.
+Leva um vídeo pronto para inglês e espanhol no mesmo formato do português: roteiro e deixas traduzidos pelo tradutor central, avatar e voz do Nei no idioma novo, montagem no explicavideos. Em espanhol, cada vídeo entra numa fila que publica aos poucos no canal ARCKHé Espanhol.
 
 - **Serve para:** Versões EN/ES de explicativos, reels e aulas.
 - **Formato:** 16:9 e 9:16 (igual ao original)
@@ -70,9 +70,9 @@ Leva um vídeo pronto para inglês e espanhol no mesmo formato do português: ro
 - **Como é acionado:** Terminal (sessão) + fila-espanhol com timer (1 vídeo a cada 2 h, até 8 por dia)
 - **Repositório:** [github.com/linnoff88-dev/explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) · fila-espanhol: repositório privado
 - **Exemplos publicados:**
-  - [REA: tu agente de IA sin trabas para adaptar programas en tu computadora](https://www.youtube.com/watch?v=S1uTys1xGnc) — Inema Espanhol, 17/10/2026, 16:9
-  - [IA Cultivada: por qué tu IA repite errores y cómo hacer que mejore](https://www.youtube.com/watch?v=hzuNcPqHOEI) — Inema Espanhol, 14/10/2026, 16:9
-  - [Codex + Claude: uno planifica, el otro critica #Shorts](https://www.youtube.com/watch?v=L3-LqTC_qeI) — Inema Espanhol, 14/10/2026, 9:16
+  - [REA: tu agente de IA sin trabas para adaptar programas en tu computadora](https://www.youtube.com/watch?v=S1uTys1xGnc) — ARCKHé Espanhol, 17/10/2026, 16:9
+  - [IA Cultivada: por qué tu IA repite errores y cómo hacer que mejore](https://www.youtube.com/watch?v=hzuNcPqHOEI) — ARCKHé Espanhol, 14/10/2026, 16:9
+  - [Codex + Claude: uno planifica, el otro critica #Shorts](https://www.youtube.com/watch?v=L3-LqTC_qeI) — ARCKHé Espanhol, 14/10/2026, 9:16
 
 ### Reels virais 9:16
 
@@ -185,9 +185,9 @@ Resumo do que os 10 maiores canais de futebol disseram: Brasileirão, futebol eu
 - **Como é acionado:** Timer: gera às 9h, publica ao meio-dia
 - **Repositório:** [github.com/linnoff88-dev/futviral](https://github.com/linnoff88-dev/arckhe-futviral)
 - **Exemplos publicados:**
-  - [Grêmio na zona de rebaixamento e na final de R$ 78 milhões](https://www.youtube.com/watch?v=7VM2auexshA) — Inema Club24, 09/11/2026, 9:16
-  - [FUTVIRAL: Flamengo pode ser campeão no Allianz e Vasco decide hoje](https://www.youtube.com/watch?v=d-J-JeG8dTU) — Inema Club24, 08/11/2026, 9:16
-  - [Flamengo a 2 vitórias do título no Allianz? A semana explicada](https://www.youtube.com/watch?v=aVWqhfVehwA) — Inema Club24, 08/11/2026, 16:9
+  - [Grêmio na zona de rebaixamento e na final de R$ 78 milhões](https://www.youtube.com/watch?v=7VM2auexshA) — ARCKHé Club24, 09/11/2026, 9:16
+  - [FUTVIRAL: Flamengo pode ser campeão no Allianz e Vasco decide hoje](https://www.youtube.com/watch?v=d-J-JeG8dTU) — ARCKHé Club24, 08/11/2026, 9:16
+  - [Flamengo a 2 vitórias do título no Allianz? A semana explicada](https://www.youtube.com/watch?v=aVWqhfVehwA) — ARCKHé Club24, 08/11/2026, 16:9
 
 #### 🧾 contaviral
 
