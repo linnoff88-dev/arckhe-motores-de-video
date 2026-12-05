@@ -26,7 +26,7 @@ Motor base dos vídeos explicativos: o roteiro vira cenas com ilustrações, cap
 - **Formato:** 16:9 e 9:16
 - **Avatar:** Sim — avatar e voz do Nei pelo estúdio HeyGen (há versão sem avatar, com voz local)
 - **Como é acionado:** Terminal (sessão com o agente) ou bot: /explicavideo <assunto> no arckheccbot
-- **Repositório:** [github.com/linnoff88-dev/explicavideos](https://github.com/linnoff88-dev/explicavideos)
+- **Repositório:** [github.com/linnoff88-dev/explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos)
 - **Exemplos publicados:**
   - [Esqueça todas as IAs: chegou o novo rei — Claude Fable 5.2 nos números: custo, esforço #shorts](https://www.youtube.com/watch?v=cgZSgxjXaWs) — ARCKHÉ AI Tec, 09/11/2026, 9:16
   - [Seu time de bots pela assinatura que você já paga: 193 de 193 testes, sem API (kit grátis)](https://www.youtube.com/watch?v=lA9BHfoVZDo) — ARCKHÉ AI FTD, 09/11/2026, 16:9
@@ -40,7 +40,7 @@ Passo a passo para um agente de IA refazer um vídeo de referência como explica
 - **Formato:** 16:9 e 9:16
 - **Avatar:** Sim — avatar e voz do Nei (HeyGen); renderiza no explicavideos
 - **Como é acionado:** Terminal (sessão com o agente), com prévia e OK antes do avatar
-- **Repositório:** [github.com/linnoff88-dev/refazvideo](https://github.com/linnoff88-dev/refazvideo)
+- **Repositório:** [github.com/linnoff88-dev/refazvideo](https://github.com/linnoff88-dev/arckhe-refazvideo)
 - **Exemplos publicados:**
   - [IA sem censura: como funciona, onde usar e quanto custa](https://www.youtube.com/watch?v=ZsnxZmxcOSQ) — ARCKHÉ AI Tec, 09/11/2026, 16:9
   - [Como criar agentes de IA que aprendem com os próprios erros](https://www.youtube.com/watch?v=bnLvmYcP4PI) — ARCKHÉ AI FTD, 08/11/2026, 16:9
@@ -54,7 +54,7 @@ Explicativo visual que ensina opções: um gráfico que funciona como mapa, a me
 - **Formato:** 16:9 completo + um reel 9:16 por opção
 - **Avatar:** Sim — avatar do Nei (meia tela no começo, depois no canto)
 - **Como é acionado:** Terminal (sessão com o agente); motor ainda em protótipo
-- **Repositório:** [github.com/linnoff88-dev/r7exp](https://github.com/linnoff88-dev/r7exp)
+- **Repositório:** [github.com/linnoff88-dev/r7exp](https://github.com/linnoff88-dev/arckhe-r7exp)
 - **Exemplos publicados:**
   - [A IA descobre. E você? #shorts](https://www.youtube.com/watch?v=0aE_BstdJkY) — ARCKHÉ AI Futuros, 04/11/2026, 9:16
   - [A IA resolveu 100 anos de ciência? As 3 descobertas explicadas no mapa](https://www.youtube.com/watch?v=PJIsN8MMHVE) — ARCKHÉ AI Futuros, 29/10/2026, 16:9
@@ -68,7 +68,7 @@ Leva um vídeo pronto para inglês e espanhol no mesmo formato do português: ro
 - **Formato:** 16:9 e 9:16 (igual ao original)
 - **Avatar:** Sim — avatar e voz do Nei no idioma
 - **Como é acionado:** Terminal (sessão) + fila-espanhol com timer (1 vídeo a cada 2 h, até 8 por dia)
-- **Repositório:** [github.com/linnoff88-dev/explicavideos](https://github.com/linnoff88-dev/explicavideos) · fila-espanhol: repositório privado
+- **Repositório:** [github.com/linnoff88-dev/explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) · fila-espanhol: repositório privado
 - **Exemplos publicados:**
   - [REA: tu agente de IA sin trabas para adaptar programas en tu computadora](https://www.youtube.com/watch?v=S1uTys1xGnc) — Inema Espanhol, 17/10/2026, 16:9
   - [IA Cultivada: por qué tu IA repite errores y cómo hacer que mejore](https://www.youtube.com/watch?v=hzuNcPqHOEI) — Inema Espanhol, 14/10/2026, 16:9
@@ -84,7 +84,7 @@ Linha de produção de reels com roteiro de 7 etapas de gatilho, do gancho com n
 - **Formato:** 9:16
 - **Avatar:** Sim — Nei em meia tela no gancho, depois no canto (HeyGen)
 - **Como é acionado:** Terminal (/r7ex) ou bot: /r7ex <tema> no arckheccbot; publicação por fila com timer
-- **Repositório:** [github.com/linnoff88-dev/r7ex](https://github.com/linnoff88-dev/r7ex)
+- **Repositório:** [github.com/linnoff88-dev/r7ex](https://github.com/linnoff88-dev/arckhe-r7ex)
 - **Exemplos publicados:**
   - [Para de criar app de IA: os 13 negócios com IA do pior ao melhor #shorts](https://www.youtube.com/watch?v=9xtleXd3Kaw) — ARCKHÉ AI FTD, 08/11/2026, 9:16
   - [Seu prompt não é cadeado: 5 travas para o agente de IA #shorts](https://www.youtube.com/watch?v=CxjmcmF-GWg) — ARCKHÉ AI Tec, 08/11/2026, 9:16
@@ -98,7 +98,7 @@ Reel de "N peças": um tema por vídeo, gancho forte no quadro de abertura, os p
 - **Formato:** 9:16 (60–90 s)
 - **Avatar:** Sim — avatar do Nei pelo estúdio HeyGen
 - **Como é acionado:** Terminal ou bot: /rtex <tema> no arckheccbot; fila com timer
-- **Repositório:** [github.com/linnoff88-dev/rtex](https://github.com/linnoff88-dev/rtex)
+- **Repositório:** [github.com/linnoff88-dev/rtex](https://github.com/linnoff88-dev/arckhe-rtex)
 - **Exemplos publicados:**
   - [Seu design virou colagem: coloque critério antes do efeito #shorts](https://www.youtube.com/watch?v=DLPw-sI_TJI) — ARCKHÉ AI FTD, 09/11/2026, 9:16
   - [Pare de pedir slide assim pro Claude: 3 peças pra ter a sua cara #shorts](https://www.youtube.com/watch?v=mz2WjAoNwok) — ARCKHÉ AI Tec, 06/11/2026, 9:16
@@ -112,7 +112,7 @@ Monta reels ilustrados em azul-marinho a partir de um roteiro.json: gera a voz n
 - **Formato:** 9:16
 - **Avatar:** Personagem ilustrado do Nei (sem HeyGen), voz local
 - **Como é acionado:** Terminal ou bot: /rtexjp <tema> no arckheccbot
-- **Repositório:** [github.com/linnoff88-dev/rtexjp](https://github.com/linnoff88-dev/rtexjp)
+- **Repositório:** [github.com/linnoff88-dev/rtexjp](https://github.com/linnoff88-dev/arckhe-rtexjp)
 - **Exemplos publicados:**
   - [Você paga 200 dólares. A IA custa até 5 mil. #shorts](https://www.youtube.com/watch?v=UKqxVXTDVfI) — ARCKHÉ AI, 05/11/2026, 9:16
   - [E se a China fechar a torneira da IA grátis? #shorts](https://www.youtube.com/watch?v=78O5l2Coiv4) — ARCKHÉ AI, 05/11/2026, 9:16
@@ -126,7 +126,7 @@ O primeiro modelo de reel em 7 etapas de gatilho (gancho, desejo, medo, facilida
 - **Formato:** 9:16
 - **Avatar:** Sim — avatar do Nei (HeyGen)
 - **Como é acionado:** Terminal (/reel7etapas) — substituído pelo r7ex
-- **Repositório:** [github.com/linnoff88-dev/reel7etapas](https://github.com/linnoff88-dev/reel7etapas)
+- **Repositório:** [github.com/linnoff88-dev/reel7etapas](https://github.com/linnoff88-dev/arckhe-reel7etapas)
 - **Exemplos publicados:**
   - [Vem aí demissão em massa de gerentes? A IA vai cobrar preparo #shorts](https://www.youtube.com/watch?v=xpDV5qQe5oE) — ARCKHÉ AI FTD, 18/10/2026, 9:16
 - Motor antigo: o exemplo mostra o padrão anterior, que levou ao r7ex. Para ver o formato atual, veja os exemplos do r7ex.
@@ -141,7 +141,7 @@ Assiste por transcrição aos vídeos dos maiores influenciadores de finanças, 
 - **Formato:** 9:16 diário + 16:9 longo no fim de semana
 - **Avatar:** Sim — Nei comentando (HeyGen)
 - **Como é acionado:** Timer: segunda a sexta 02:00, balanço no sábado
-- **Repositório:** [github.com/linnoff88-dev/finviral](https://github.com/linnoff88-dev/finviral)
+- **Repositório:** [github.com/linnoff88-dev/finviral](https://github.com/linnoff88-dev/arckhe-finviral)
 - **Exemplos publicados:**
   - [US$ 3 trilhões somem de Wall Street: a bolha da IA vai estourar?](https://www.youtube.com/watch?v=lVnzzTdXz9I) — ARCKHÉ AI TIA, 09/11/2026, 9:16
   - [Selic parada em 13,75%: o que esperar até dezembro, explicado](https://www.youtube.com/watch?v=pZ2ZCs_Udyo) — ARCKHÉ AI TIA, 08/11/2026, 16:9
@@ -155,7 +155,7 @@ O mesmo radar para médicos, nutricionistas e psicólogos de maior audiência: t
 - **Formato:** 9:16 diário + 16:9 longo no fim de semana
 - **Avatar:** Sim — Nei comentando (HeyGen)
 - **Como é acionado:** Timer: segunda a sexta 05:00, balanço no sábado
-- **Repositório:** [github.com/linnoff88-dev/saudeviral](https://github.com/linnoff88-dev/saudeviral)
+- **Repositório:** [github.com/linnoff88-dev/saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral)
 - **Exemplos publicados:**
   - [Seu tipo sanguíneo muda o risco de câncer? O radar da saúde](https://www.youtube.com/watch?v=fN8iKWuTbmg) — ARCKHÉ AI TIA, 09/11/2026, 9:16
   - [Borderline, luto do vivo e 1.800 degraus | A semana explicada](https://www.youtube.com/watch?v=xgvdLWqTtQw) — ARCKHÉ AI TIA, 08/11/2026, 16:9
@@ -169,7 +169,7 @@ Radar do que os maiores advogados do YouTube disseram sobre direitos: consumidor
 - **Formato:** 9:16 diário + 16:9 longo no fim de semana
 - **Avatar:** Sim — Nei comentando (HeyGen)
 - **Como é acionado:** Timer: segunda a sexta 08:00, balanço no sábado
-- **Repositório:** [github.com/linnoff88-dev/advviral](https://github.com/linnoff88-dev/advviral)
+- **Repositório:** [github.com/linnoff88-dev/advviral](https://github.com/linnoff88-dev/arckhe-advviral)
 - **Exemplos publicados:**
   - [Processos contra o INSS mais que dobraram: por que tanta gente vai à Justiça](https://www.youtube.com/watch?v=TE9-6B4NbxM) — ARCKHÉ AI TIA, 09/11/2026, 9:16
   - [Ataque hacker de US$ 49 mi à cripto: quem paga? | A semana explicada](https://www.youtube.com/watch?v=glv2cyDDECc) — ARCKHÉ AI TIA, 08/11/2026, 16:9
@@ -183,7 +183,7 @@ Resumo do que os 10 maiores canais de futebol disseram: Brasileirão, futebol eu
 - **Formato:** 9:16 diário + 16:9 longo no fim de semana
 - **Avatar:** Sim — Nei comentando (HeyGen)
 - **Como é acionado:** Timer: gera às 9h, publica ao meio-dia
-- **Repositório:** [github.com/linnoff88-dev/futviral](https://github.com/linnoff88-dev/futviral)
+- **Repositório:** [github.com/linnoff88-dev/futviral](https://github.com/linnoff88-dev/arckhe-futviral)
 - **Exemplos publicados:**
   - [Grêmio na zona de rebaixamento e na final de R$ 78 milhões](https://www.youtube.com/watch?v=7VM2auexshA) — Inema Club24, 09/11/2026, 9:16
   - [FUTVIRAL: Flamengo pode ser campeão no Allianz e Vasco decide hoje](https://www.youtube.com/watch?v=d-J-JeG8dTU) — Inema Club24, 08/11/2026, 9:16
@@ -197,7 +197,7 @@ Resumo do que os 10 maiores canais de contabilidade e tributos disseram: leis e 
 - **Formato:** 9:16 diário + 16:9 longo no fim de semana
 - **Avatar:** Sim — Nei comentando (HeyGen)
 - **Como é acionado:** Timer: gera às 10h, publica às 13h
-- **Repositório:** [github.com/linnoff88-dev/contaviral](https://github.com/linnoff88-dev/contaviral)
+- **Repositório:** [github.com/linnoff88-dev/contaviral](https://github.com/linnoff88-dev/arckhe-contaviral)
 - **Exemplos publicados:**
   - [Perdão do MEI: quem parcelou pode parar? E o Seletivo só em fevereiro](https://www.youtube.com/watch?v=0EG5d9CgNLo) — ARCKHÉ AI TIA, 09/11/2026, 9:16
   - [CBS a 11,34%? A alíquota que assustou e o que mais mudou na semana](https://www.youtube.com/watch?v=noBpqjKgdNQ) — ARCKHÉ AI TIA, 08/11/2026, 9:16
@@ -213,7 +213,7 @@ Transforma alertas de tempo severo num vídeo de "sala de crise": baixa dados p�
 - **Formato:** 9:16
 - **Avatar:** Sim — Nei pelo estúdio HeyGen
 - **Como é acionado:** Timers ao longo do dia (Clima 24 h, Previsão do Dia, Clima do DIA, alertas)
-- **Repositório:** [github.com/linnoff88-dev/eventosextremospub](https://github.com/linnoff88-dev/eventosextremospub)
+- **Repositório:** [github.com/linnoff88-dev/eventosextremospub](https://github.com/linnoff88-dev/arckhe-eventosextremospub)
 - **Exemplos publicados:**
   - [O clima no mundo 09/11: duna cai sobre barracas em Gaza, enxurrada no Iraque #Shorts](https://www.youtube.com/watch?v=i11SMouAllE) — Eventos Extremos ARCKHÉ AI, 09/11/2026, 9:16
   - [654 cidades em alerta de tempestade amanhã · Alerta da semana 09/11 #Shorts](https://www.youtube.com/watch?v=E8xsGn0xRXQ) — Eventos Extremos ARCKHÉ AI, 09/11/2026, 9:16
@@ -241,7 +241,7 @@ Timelapse 3D da história de uma cidade: relevo real, prédios do OpenStreetMap 
 - **Formato:** 16:9
 - **Avatar:** Opcional — fase 3 com avatar do Nei
 - **Como é acionado:** Terminal (skill historia-timelapse); fila de publicação
-- **Repositório:** [github.com/linnoff88-dev/historia-timelapse](https://github.com/linnoff88-dev/historia-timelapse)
+- **Repositório:** [github.com/linnoff88-dev/historia-timelapse](https://github.com/linnoff88-dev/arckhe-historia-timelapse)
 - **Exemplos publicados:**
   - [Porto Alegre de 1772 a 2024: 252 anos em um timelapse 3D com luz realista](https://www.youtube.com/watch?v=WzPVdaal1OY) — Aventuras ARCKHÉ AI, 24/10/2026, 16:9
   - [O centro de Itaguaí em 3D: da Matriz de 1729 à cidade do futuro](https://www.youtube.com/watch?v=dalR1xWPFlE) — Aventuras ARCKHÉ AI, 23/10/2026, 16:9
@@ -255,7 +255,7 @@ Transforma matérias reais do acervo do ARCKHÉ AI Aventura (2001 a 2012), com o
 - **Formato:** 16:9
 - **Avatar:** Não — fotos do acervo + narração
 - **Como é acionado:** Terminal / lote, com publicação no canal Aventuras ARCKHÉ AI
-- **Repositório:** [github.com/linnoff88-dev/aventurasarckhevideo](https://github.com/linnoff88-dev/aventurasarckhevideo)
+- **Repositório:** [github.com/linnoff88-dev/aventurasarckhevideo](https://github.com/linnoff88-dev/arckhe-motores-de-video)
 - **Exemplos publicados:**
   - [Beto Monteiro vence sob calor de 35°C na Fórmula Truck | Memórias de Aventura #166](https://www.youtube.com/watch?v=vjsykS5_9HU) — Aventuras ARCKHÉ AI, 09/11/2026, 16:9
   - [Allam Khodair: de 4º a vencedor na Stock Car 2010 | Memórias de Aventura #165](https://www.youtube.com/watch?v=PLPcwWAQgqE) — Aventuras ARCKHÉ AI, 09/11/2026, 16:9
@@ -269,7 +269,7 @@ Todo dia faz o reel "Bombando no GitHub": os 10 projetos que mais ganharam estre
 - **Formato:** 9:16
 - **Avatar:** Sim — avatar do Nei (HeyGen)
 - **Como é acionado:** Timer: gera às 9h, publica às 11h
-- **Repositório:** [github.com/linnoff88-dev/gitbombando](https://github.com/linnoff88-dev/gitbombando)
+- **Repositório:** [github.com/linnoff88-dev/gitbombando](https://github.com/linnoff88-dev/arckhe-gitbombando)
 - **Exemplos publicados:**
   - [Caça-apelidos dispara ao topo do GitHub com +4.294 estrelas em um dia #Shorts](https://www.youtube.com/watch?v=W3Mds0R28_A) — ARCKHÉ AI Tec, 09/11/2026, 9:16
   - [Cloudflare segue no topo e um caça-apelidos invade o pódio: +2.085 estrelas no GitHub #Shorts](https://www.youtube.com/watch?v=vXoQJMnVT1w) — ARCKHÉ AI Tec, 08/11/2026, 9:16
@@ -285,7 +285,7 @@ Skill para o Claude Code e o Codex em que cada quadro é escrito em código (HTM
 - **Formato:** 16:9 e 9:16 do mesmo projeto
 - **Avatar:** Não (rosto opcional, até meia tela)
 - **Como é acionado:** Terminal (skill no Claude Code ou Codex)
-- **Repositório:** [github.com/linnoff88-dev/video-codigo](https://github.com/linnoff88-dev/video-codigo)
+- **Repositório:** [github.com/linnoff88-dev/video-codigo](https://github.com/linnoff88-dev/arckhe-video-codigo)
 - **Exemplos publicados:**
   - [Lead que espera esfria: do WhatsApp à venda em 1 minuto, feito com código #Shorts](https://www.youtube.com/watch?v=4ILX66Hddtk) — ARCKHÉ AI FTD, 06/11/2026, 9:16
   - [Do WhatsApp à venda: filme de produto feito 100% com código](https://www.youtube.com/watch?v=tWv1mEIK62c) — ARCKHÉ AI FTD, 06/11/2026, 16:9
@@ -299,7 +299,7 @@ Kit com skill para o Claude Code que transforma uma pergunta "E se…?" num reel
 - **Formato:** 9:16 (~60 s)
 - **Avatar:** Não
 - **Como é acionado:** Terminal (skill no Claude Code)
-- **Repositório:** [github.com/linnoff88-dev/reel-ciencia-3d](https://github.com/linnoff88-dev/reel-ciencia-3d)
+- **Repositório:** [github.com/linnoff88-dev/reel-ciencia-3d](https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d)
 - **Exemplos publicados:**
   - [E se o Sol sumisse agora? Animação 3D feita só com código](https://www.youtube.com/watch?v=FDtJim4xHjY) — ARCKHÉ AI FTD, 06/11/2026, 9:16
   - [E se a Lua sumisse? Animação 3D feita só com código](https://www.youtube.com/watch?v=nUsGrdZ-8MY) — ARCKHÉ AI FTD, 06/11/2026, 9:16
@@ -313,7 +313,7 @@ Kit que ensina o Claude Code a fazer explicativos na horizontal sem gravar nada:
 - **Formato:** 16:9
 - **Avatar:** Não
 - **Como é acionado:** Terminal (skill no Claude Code)
-- **Repositório:** [github.com/linnoff88-dev/video-sem-rosto](https://github.com/linnoff88-dev/video-sem-rosto)
+- **Repositório:** [github.com/linnoff88-dev/video-sem-rosto](https://github.com/linnoff88-dev/arckhe-video-sem-rosto)
 - Ainda sem vídeo publicado no YouTube por este motor; os vídeos de demonstração estão no guia do projeto.
 
 #### 🎓 videos-cursos-arckhe
@@ -324,7 +324,7 @@ Motor que transforma um curso ARCKHÉ AI (site estático) numa série de vídeos
 - **Formato:** 16:9 (e 9:16 com --vertical)
 - **Avatar:** Não — narração com voz clonada local
 - **Como é acionado:** Terminal (skill videos-cursos-arckhe)
-- **Repositório:** [github.com/linnoff88-dev/videos-cursos-arckhe](https://github.com/linnoff88-dev/videos-cursos-arckhe)
+- **Repositório:** [github.com/linnoff88-dev/videos-cursos-arckhe](https://github.com/linnoff88-dev/arckhe-motores-de-video)
 - Nenhum vídeo deste motor aparece no histórico de publicações; o guia do projeto mostra o exemplo do curso FEP.
 
 ### Apoio
@@ -335,7 +335,7 @@ Suíte de voz com IA local que todos os motores usam por baixo: baixa vídeos, t
 
 - **Serve para:** Voz, transcrição, download e música/efeitos para os outros motores.
 - **Como é acionado:** Terminal (scripts) ou API local
-- **Repositório:** [github.com/linnoff88-dev/arckhevox](https://github.com/linnoff88-dev/arckhevox)
+- **Repositório:** [github.com/linnoff88-dev/arckhevox](https://github.com/linnoff88-dev/arckhe-motores-de-video)
 - Motor de apoio: não publica vídeo próprio.
 
 ## O processo, do início ao fim
