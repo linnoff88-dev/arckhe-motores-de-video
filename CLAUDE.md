@@ -17,4 +17,6 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
+- Grafia da marca é **ARCKHÉ** (É agudo), nunca `ARCKHÈ`; no rodapé do banner usar só `Arckhé AI · O FUTURO DA INTELIGÊNCIA ARTIFICIAL É AGORA`, sem URL. (06/12/2026)
+- Nunca usar a ferramenta `write` em arquivo binário (imagem): salvar sempre via PIL/script. (06/12/2026)
 - Pasta de origem `output/explica-<id>` mistura explicavideo e refazvideo: separar pelo registro de produções (coluna Ferramenta), nêo pelo nome da pasta. (09/11/2026)

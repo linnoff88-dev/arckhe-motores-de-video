@@ -363,4 +363,4 @@ Fora da máquina que publica os vídeos não existe o histórico do yt-pubx: o s
 
 ## Licença
 
-MIT. Projeto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-motores-de-video).
+MIT. Projeto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-motores-de-video/).
