@@ -17,6 +17,7 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
+- Capa (`capa/capa.png`) segue o padrão novo: `Arckhé AI` + tagline PT, sem linha de URL. (06/12/2026)
 - Rodapé dos banners por idioma: PT `O FUTURO DA INTELIGÊNCIA ARTIFICIAL É AGORA`, EN `THE FUTURE OF ARTIFICIAL INTELLIGENCE IS NOW`, ES `EL FUTURO DE LA INTELIGENCIA ARTIFICIAL ES AHORA`; sempre precedido de `Arckhé AI ·`, sem URL. (06/12/2026)
 - Em edição de banner, cobrir só a palavra trocada e preservar o espaço original; se cobrir o espaço, o texto novo cola no seguinte (`ARCKHÉengines`). (06/12/2026)
 - Grafia da marca é **ARCKHÉ** (É agudo), nunca `ARCKHÈ`; no rodapé usar só `Arckhé AI ·` + tagline (ver regra de idioma abaixo), sem URL. (06/12/2026)
