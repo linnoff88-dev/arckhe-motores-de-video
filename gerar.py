@@ -13,8 +13,13 @@ from datetime import datetime
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SLUG = "motores-de-video"
-REPO = f"https://github.com/linnoff88-dev/{SLUG}"
-PAGES = f"https://linnoff88-dev.github.io/arckhe-motores-de-video/arckhe-{SLUG}/guia/"
+REPO_SLUG = "arckhe-" + SLUG
+REPO = f"https://github.com/linnoff88-dev/{REPO_SLUG}"
+SITE = f"https://linnoff88-dev.github.io/{REPO_SLUG}/"
+PAGES = f"{SITE}guia/"
+CAPA = f"{SITE}capa/capa.png"
+FAVICON = f"{SITE}capa/favicon.ico"
+ARCKHE_AI = "https://linnoff88-dev.github.io/arckhe-ai/"
 LANGS = ("pt", "en", "es")
 CAMPOS = ("nome", "oque", "serve", "formato", "avatar", "acionamento", "nota_exemplos")
 FALTAS = {"en": set(), "es": set()}
@@ -258,6 +263,9 @@ def card_motor(m, T, por_id):
 def guia(lang, dados, pt, trad):
     T = Txt(lang, pt, trad)
     pre = "" if lang == "pt" else "../"
+    # capa/favicon ficam na raiz do repo: um nivel acima da raiz do guia
+    capa_rel = pre + "../capa/capa.png"
+    favicon_rel = pre + "../capa/favicon.ico"
     sufixo = "" if lang == "pt" else f"-{lang}"
     n = len(dados["motores"])
     por_id = {m["id"]: m for m in dados["motores"]}
@@ -294,7 +302,8 @@ def guia(lang, dados, pt, trad):
 <link rel="alternate" hreflang="pt-BR" href="{PAGES}">
 <link rel="alternate" hreflang="en" href="{PAGES}en/">
 <link rel="alternate" hreflang="es" href="{PAGES}es/">
-<meta property="og:image" content="{PAGES}assets/banner{sufixo}.jpg">
+<meta property="og:image" content="{capa_rel}">
+<link rel="icon" href="{favicon_rel}" type="image/x-icon">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -305,7 +314,7 @@ def guia(lang, dados, pt, trad):
 <nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🎞️</span> {SLUG}</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="{ARCKHE_AI}" target="_blank" rel="noopener">Arckhé</a><span class="sep">-</span><a class="pro" href="{ARCKHE_AI}" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     <a class="sec" href="#escolher">{e(T("ui.nav_escolher"))}</a>
     <a class="sec" href="#motores">{e(T("ui.nav_motores"))}</a>
@@ -383,7 +392,7 @@ def guia(lang, dados, pt, trad):
 <footer>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">JSON</div><div class="pill">GitHub Pages</div>
-    <p style="margin-top:18px">{SLUG} · {e(T("ui.rodape"))} · <a href="{REPO}">{repo_curto(REPO)}</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">{SLUG} · {e(T("ui.rodape"))} · <a href="{REPO}">{repo_curto(REPO)}</a> · <a href="{ARCKHE_AI}">Arckhé AI</a></p>
   </div>
 </footer>
 
