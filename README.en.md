@@ -255,7 +255,7 @@ Turns real stories from the ARCKHÉ Aventura archive (2001 to 2012), using adven
 - **Format:** 16:9
 - **Avatar:** No — archive photos + narration
 - **How it is triggered:** Terminal / batch, with publishing to the Aventuras ARCKHÉ channel
-- **Repository:** [github.com/linnoff88-dev/aventurasARCKHÉvideo](https://github.com/linnoff88-dev/arckhe-motores-de-video/Évideo)
+- **Repository:** [github.com/linnoff88-dev/aventurasARCKHÉvideo](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - **Published examples:**
   - [Beto Monteiro vence sob calor de 35°C na Fórmula Truck | Memórias de Aventura #166](https://www.youtube.com/watch?v=vjsykS5_9HU) — Aventuras ARCKHÉ, 2026-11-09, 16:9
   - [Allam Khodair: de 4º a vencedor na Stock Car 2010 | Memórias de Aventura #165](https://www.youtube.com/watch?v=PLPcwWAQgqE) — Aventuras ARCKHÉ, 2026-11-09, 16:9
@@ -324,7 +324,7 @@ An engine that turns an ARCKHÉ course (static website) into a narrated, animate
 - **Format:** 16:9 (and 9:16 with --vertical)
 - **Avatar:** No — narration with a locally cloned voice
 - **How it is triggered:** Terminal (videos-cursos-ARCKHÉ skill)
-- **Repository:** [github.com/linnoff88-dev/videos-cursos-ARCKHÉ](https://github.com/linnoff88-dev/arckhe-motores-de-video/É)
+- **Repository:** [github.com/linnoff88-dev/videos-cursos-ARCKHÉ](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - No videos from this engine appear in the publication history; the project guide shows the FEP course example.
 
 ### Support
@@ -335,7 +335,7 @@ A local AI voice suite used behind the scenes by all the engines: downloads vide
 
 - **Best for:** Voice, transcription, downloads, and music/sound effects for the other engines.
 - **How it is triggered:** Terminal (scripts) or local API
-- **Repository:** [github.com/linnoff88-dev/ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-motores-de-video/Évox)
+- **Repository:** [github.com/linnoff88-dev/ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - Support engine: it does not publish its own videos.
 
 ## The process, start to finish

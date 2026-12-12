@@ -724,7 +724,7 @@
       "formato": "16:9",
       "avatar": "Nêo — fotos do acervo + narraçêo",
       "acionamento": "Terminal / lote, com publicaçêo no canal Aventuras ARCKHÉ",
-      "repo": "https://github.com/linnoff88-dev/aventurasARCKHÉvideo",
+      "repo": "https://github.com/linnoff88-dev/arckhe-motores-de-video/",
       "exemplos": [
         {
           "video_id": "vjsykS5_9HU",
@@ -893,7 +893,7 @@
       "formato": "16:9 (e 9:16 com --vertical)",
       "avatar": "Nêo — narraçêo com voz clonada local",
       "acionamento": "Terminal (skill videos-cursos-ARCKHÉ)",
-      "repo": "https://github.com/linnoff88-dev/videos-cursos-ARCKHÉ",
+      "repo": "https://github.com/linnoff88-dev/arckhe-motores-de-video/",
       "nota_exemplos": "Nenhum vídeo deste motor aparece no histórico de publicações; o guia do projeto mostra o exemplo do curso FEP.",
       "exemplos": []
     },
@@ -907,7 +907,7 @@
       "formato": "—",
       "avatar": "—",
       "acionamento": "Terminal (scripts) ou API local",
-      "repo": "https://github.com/linnoff88-dev/ARCKHÉvox",
+      "repo": "https://github.com/linnoff88-dev/arckhe-motores-de-video/",
       "nota_exemplos": "Motor de apoio: nêo publica vídeo próprio.",
       "exemplos": []
     }

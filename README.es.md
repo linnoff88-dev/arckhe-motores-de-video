@@ -255,7 +255,7 @@ Transforma artículos reales del archivo de ARCKHÉ Aventura (2001 a 2012), con 
 - **Formato:** 16:9
 - **Avatar:** No — fotos del archivo + narración
 - **Cómo se activa:** Terminal / lote, con publicación en el canal Aventuras ARCKHÉ
-- **Repositorio:** [github.com/linnoff88-dev/aventurasARCKHÉvideo](https://github.com/linnoff88-dev/arckhe-motores-de-video/Évideo)
+- **Repositorio:** [github.com/linnoff88-dev/aventurasARCKHÉvideo](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - **Ejemplos publicados:**
   - [Beto Monteiro vence sob calor de 35°C na Fórmula Truck | Memórias de Aventura #166](https://www.youtube.com/watch?v=vjsykS5_9HU) — Aventuras ARCKHÉ, 09/11/2026, 16:9
   - [Allam Khodair: de 4º a vencedor na Stock Car 2010 | Memórias de Aventura #165](https://www.youtube.com/watch?v=PLPcwWAQgqE) — Aventuras ARCKHÉ, 09/11/2026, 16:9
@@ -324,7 +324,7 @@ Motor que convierte un curso ARCKHÉ (sitio estático) en una serie de videos na
 - **Formato:** 16:9 (y 9:16 con --vertical)
 - **Avatar:** No — narración con voz clonada local
 - **Cómo se activa:** Terminal (skill videos-cursos-ARCKHÉ)
-- **Repositorio:** [github.com/linnoff88-dev/videos-cursos-ARCKHÉ](https://github.com/linnoff88-dev/arckhe-motores-de-video/É)
+- **Repositorio:** [github.com/linnoff88-dev/videos-cursos-ARCKHÉ](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - No aparece ningún video de este motor en el historial de publicaciones; la guía del proyecto muestra el ejemplo del curso FEP.
 
 ### Apoyo
@@ -335,7 +335,7 @@ Suite de voz con IA local que todos los motores usan por debajo: descarga videos
 
 - **Sirve para:** Voz, transcripción, descarga y música/efectos para los otros motores.
 - **Cómo se activa:** Terminal (scripts) o API local
-- **Repositorio:** [github.com/linnoff88-dev/ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-motores-de-video/Évox)
+- **Repositorio:** [github.com/linnoff88-dev/ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-motores-de-video/)
 - Motor de apoyo: no publica videos propios.
 
 ## El proceso, de principio a fin
