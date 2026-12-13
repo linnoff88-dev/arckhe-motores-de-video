@@ -314,7 +314,7 @@ def guia(lang, dados, pt, trad):
 <nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🎞️</span> {SLUG}</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="{ARCKHE_AI}" target="_blank" rel="noopener">Arckhé</a><span class="sep">-</span><a class="pro" href="{ARCKHE_AI}" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="{ARCKHE_AI}" target="_blank" rel="noopener">ARCKHÉ</a><span class="sep">-</span><a class="pro" href="{ARCKHE_AI}" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     <a class="sec" href="#escolher">{e(T("ui.nav_escolher"))}</a>
     <a class="sec" href="#motores">{e(T("ui.nav_motores"))}</a>
@@ -392,7 +392,7 @@ def guia(lang, dados, pt, trad):
 <footer>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">JSON</div><div class="pill">GitHub Pages</div>
-    <p style="margin-top:18px">{SLUG} · {e(T("ui.rodape"))} · <a href="{REPO}">{repo_curto(REPO)}</a> · <a href="{ARCKHE_AI}">Arckhé AI</a></p>
+    <p style="margin-top:18px">{SLUG} · {e(T("ui.rodape"))} · <a href="{REPO}">{repo_curto(REPO)}</a> · <a href="{ARCKHE_AI}">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
